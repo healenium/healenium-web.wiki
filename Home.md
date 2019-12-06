@@ -22,9 +22,10 @@ https://github.com/healenium/healenium-plugin - Intellij IDEA Plugin
 https://github.com/healenium/healenium-example -  Usage Example
 
 ## CONTACTS
-Nikolai_Kobzev@epam.com - Key Developer
-
 Anna_Chernyshova@epam.com - Project manager
 
+Dzmitry_Humianiuk@epam.com - Project supervisor
+
+Nikolai_Kobzev@epam.com - Key Developer
 
 Sponsored by Epam Licensed under Apache license 2.0
