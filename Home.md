@@ -20,7 +20,7 @@ Welcome to the healenium-web guide!
 * Applicable for mobile testing as well;
 
 ## HOW IT WORKS
-![](https://imgur.com/ZYePmkg)
+![](https://i.imgur.com/ZYePmkg.png)
 
 * Handles NoSuchElement test failures: In runtime replaces failed control with a new value that matches the best and performs an action with replaced control successfully;
 * Supports advanced features: Parallel test run, Remote test run, Iframes, Actions, Selenide integration; 
