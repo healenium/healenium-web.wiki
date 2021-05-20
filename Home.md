@@ -20,12 +20,22 @@ Welcome to the healenium-web guide!
 * Applicable for mobile testing as well;
 
 ## HOW IT WORKS
-![](https://imgur.com/8yB88zi.png)
-
 * Handles NoSuchElement test failures: In runtime replaces failed control with a new value that matches the best and performs an action with replaced control successfully;
 * Supports advanced features: Parallel test run, Remote test run, Iframes, Actions, Selenide integration; 
+![](https://i.imgur.com/y8Usu8A.jpg)
 
 ## ARCHITECTURE DIAGRAM
+Healenium includes several components:
+
+**Healenium-Web**- library that implements Selenium and serves as dependency in Test Automation Framework
+
+**Healenium-backed** - service that stores and process healing-related information
+
+**Tree-comparing** - library with healing algorithm implementation
+
+**Healenium-report** - Maven or Gradle report that listens test suit run
+
+**Healenium IDEA plugin** - plugin to update healed locators in codebase
 ![](https://i.imgur.com/vXrtqoT.jpg)
 
 ## REPORTING AND CODE BASE UPDATES
