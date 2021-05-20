@@ -25,14 +25,15 @@ Welcome to the healenium-web guide!
 * Handles NoSuchElement test failures: In runtime replaces failed control with a new value that matches the best and performs an action with replaced control successfully;
 * Supports advanced features: Parallel test run, Remote test run, Iframes, Actions, Selenide integration; 
 
-## BACKEND AECHITECTURE DIAGRAM
-![](https://i.imgur.com/AEiPXoq.png)
+## ARCHITECTURE DIAGRAM
+![](https://i.imgur.com/vXrtqoT.jpg)
 
 ## REPORTING AND CODE BASE UPDATES
-![](https://i.imgur.com/ov8o9Lt.png)
-
 * Provides visibility of controls state: Detailed reporting with fixed control values and screenshots; 
-* Updates test code base: Intellij IDE plugin to update controls with new values in the code base just in one click;
+![](https://github.com/healenium/healenium-example-maven/raw/master/img_1.png)
+* Updates test code base: Intellij IDE plugin to update controls with new values in the code base just in 2-clicks;
+![](https://github.com/healenium/healenium-example-maven/raw/master/img_5.png)
+![](https://github.com/healenium/healenium-example-maven/raw/master/img_4.png)
 
 ## GIT REPOSITORIES STRUCTURE 
 https://github.com/healenium/healenium-backend - Healenium Backend
@@ -46,6 +47,6 @@ Anna_Chernyshova@epam.com - Project manager
 
 Dzmitry_Humianiuk@epam.com - Project supervisor
 
-Nikolai_Kobzev@epam.com - Key Developer
+Aliaksei_Ashukha@epam.com - Key Developer
 
 Sponsored by Epam Licensed under Apache license 2.0
