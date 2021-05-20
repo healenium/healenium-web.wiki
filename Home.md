@@ -29,7 +29,7 @@ Healenium includes several components:
 
 **Healenium-Web**- library that implements Selenium and serves as dependency in Test Automation Framework
 
-**Healenium-backed** - service that stores and process healing-related information
+**Healenium-backend** - service that stores and process healing-related information
 
 **Tree-comparing** - library with healing algorithm implementation
 
